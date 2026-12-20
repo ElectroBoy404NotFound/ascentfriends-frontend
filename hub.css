@@ -1,0 +1,6 @@
+.hub-card { border: 0; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08); }
+.hub-thumb { width: 100%; height: 160px; object-fit: cover; background: #eee; border-radius: 6px 6px 0 0; }
+.hub-page-img { max-width: 100%; border: 1px solid #ddd; border-radius: 4px; margin-bottom: 1rem; }
+#drawCanvas { background: #fff; border: 1px solid #ccc; border-radius: 6px; touch-action: none; max-width: 100%; cursor: crosshair; }
+.hub-chip { font-size: 0.75rem; }
+.hub-file-row { display: flex; align-items: center; gap: 0.5rem; }
