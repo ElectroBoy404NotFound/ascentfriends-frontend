@@ -1,4 +1,4 @@
-const EXAM_LABELS = { UNIT_TEST: "Unit test", MIDTERM: "Midterm", PRELIM: "Prelim", FINAL: "Final", PRACTICE: "Practice", OTHER: "Other" };
+const EXAM_LABELS = { MAINS: "Mains", ADV: "Advance", SPEED: "Speedtest", IPE: "IPE", OTHER: "Other" };
 const paperParams = new URLSearchParams(window.location.search);
 const paperId = paperParams.get("id");
 let paperFilters = { subjectId: paperParams.get("subjectId") || "", examType: "", academicYear: "", q: "", page: 0 };
