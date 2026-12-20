@@ -1,4 +1,4 @@
-const HUB_API = "http://localhost:8081";
+const HUB_API = "https://www.api.ascentstudyhub.dev.nikunjdoke.in";
 
 const HUB_KEYS = {
     token: "hub.token",
